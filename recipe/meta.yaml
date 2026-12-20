@@ -3,7 +3,7 @@
 
 package:
   name: r-effects
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 065318f44b87e5d2d58232843fd77ba38ddf40e50a2ca80e8265d83843b0ebb1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
